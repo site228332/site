@@ -1,0 +1,67 @@
+html {
+  padding-bottom: 20px;
+  background: linear-gradient(-45deg, rgba(102, 126, 234, 1) 0%, rgba(118, 75, 162, 1) 50%, rgb(105, 51, 159) 100%);
+}
+.gallery-wrapper {
+  margin-top: 50px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: 250px;
+  /* grid-auto-columns: 150px; */
+  gap: 20px;
+  grid-auto-flow: dense;
+}
+.gallery-block {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+
+  box-shadow: 0px 0px 5px 1px rgb(75, 21, 156);
+}
+.gallery-block::before {
+  border-radius: 10px;
+  content: "";
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  box-shadow: inset 0px 0px 10px 2px rgb(42, 42, 42);
+}
+.gallery-block img {
+  position: relative;
+  z-index: -20;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: 0.5s all;
+}
+
+.gallery-block:nth-child(3n) {
+  grid-column: span 2;
+}
+.gallery-block:nth-child(4n) {
+  grid-row: span 2;
+}
+.gallery-block:nth-child(5n) {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+.gallery-block:hover img {
+  transform: scale(1.1);
+}
+.gallery-button {
+  width: 250px;
+  color: white;
+  border: 2px solid white;
+  background-color: rgba(118, 75, 162, 0.2);
+  margin: 30px auto 0px auto;
+  cursor: pointer;
+}
+.gallery-button:hover {
+  background-color: rgba(118, 75, 162, 0.63);
+}
+
+nav a:hover {
+  background-color: rgba(118, 75, 162, 0.9);
+}

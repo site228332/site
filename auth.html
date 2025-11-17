@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/auth.css" />
+    <title>Авторизация</title>
+  </head>
+  <body>
+    <div class="wrapper">
+      <header class="fixed-header">
+        <div class="container">
+          <nav>
+            <ul>
+              <li>
+                <a href="./index.html"><img class="header-icon" src="./img/1.png" alt="" /></a>
+              </li>
+              <div class="nav-right">
+                <li><a href="./auth.html">Авторизация</a></li>
+                <li><a href="./sun.html">Солнце</a></li>
+                <li><a href="./gallery.html">Галерея</a></li>
+              </div>
+            </ul>
+          </nav>
+        </div>
+      </header>
+      <main>
+        <div class="video-background">
+          <video autoplay muted loop id="space-video">
+            <source src="./img/large.mp4" type="video/mp4" />
+          </video>
+
+          <div class="content">
+            <form class="form-auth" method="POST">
+              <div class="form-header">
+                <h2 class="form-title">Авторизация</h2>
+              </div>
+
+              <div class="form-group">
+                <label for="login" class="form-label">Логин или Email</label>
+                <div class="input-container">
+                  <input
+                    type="text"
+                    id="login"
+                    name="login"
+                    class="form-input"
+                    placeholder="Введите ваш логин или email"
+                    required />
+                  <span class="input-icon">👤</span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="password" class="form-label">Пароль</label>
+                <div class="input-container">
+                  <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    class="form-input"
+                    placeholder="Введите ваш пароль"
+                    required />
+                  <span class="input-icon">🔒</span>
+                </div>
+              </div>
+
+              <button type="submit" class="submit-btn">
+                <span class="btn-text">Войти</span>
+                <span class="btn-icon">→</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </main>
+      <footer>
+        <div class="container"></div>
+      </footer>
+    </div>
+  </body>
+</html>

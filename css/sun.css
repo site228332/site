@@ -1,0 +1,105 @@
+header {
+  background-color: rgba(255, 107, 53, 0.5);
+  box-shadow: 0px 2px 5px 0px rgba(167, 100, 45, 0.8);
+}
+nav a:hover {
+  background-color: rgba(203, 85, 43, 0.5);
+}
+html {
+  background-image: url("../img/sun.gif");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.sun-page {
+  background: linear-gradient(
+    -90deg,
+    rgba(255, 107, 53, 0.8) 0%,
+    rgba(247, 146, 30, 0.7) 50%,
+    rgba(255, 208, 0, 0.3) 100%
+  );
+  color: rgb(51, 51, 51);
+  min-height: 100vh;
+  padding-bottom: 50px;
+}
+
+.sun_ {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 40px 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.sun-content h1 {
+  font-size: 60px;
+  margin-bottom: 16px;
+  color: #fff;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.subtitle {
+  font-size: 24px;
+  color: #fff;
+  opacity: 0.9;
+}
+.description {
+  color: #fff;
+  opacity: 0.9;
+}
+
+.sun-info {
+  padding: 60px 40px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.info-card {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.info-card:hover {
+  transform: translateY(-5px);
+}
+
+.info-card h3 {
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+}
+
+.info-card .value {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: rgb(255, 107, 53);
+  margin-bottom: 5px;
+}
+
+.info-card .desc {
+  color: rgb(102, 102, 102);
+  font-size: 0.9rem;
+}
+
+.sun-button {
+  width: 250px;
+  color: white;
+  border: 2px solid white;
+  background-color: rgba(255, 107, 53, 0.1);
+  margin: 30px auto 0px auto;
+  cursor: pointer;
+}
+.sun-button:hover {
+  background-color: rgba(255, 107, 53, 0.4);
+}
